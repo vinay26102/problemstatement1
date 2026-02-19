@@ -1,0 +1,7 @@
+<suite name="CapstoneSuite">
+   <test name="WordPressTest">
+       <classes>
+           <class name="runner.TestRunner"/>
+       </classes>
+   </test>
+</suite>
